@@ -3,7 +3,7 @@ import { Icon, type IconName } from "@/components/Icon";
 import { HeroSection } from "@/components/ui/hero-section";
 import { TechStackCard } from "@/components/ui/tech-stack";
 import { LiquidMetalButton } from "@/components/ui/liquid-metal-button";
-import { CtaBand, StatsBar } from "@/components/sections";
+import { CtaBand } from "@/components/sections";
 import {
   Button,
   Cell,
@@ -291,7 +291,6 @@ export default function HomePage() {
     <>
       <HeroSection />
       <TrustStrip />
-      <StatsBar />
       <Engagements />
       <AiCapabilities />
       <ServicesGrid />

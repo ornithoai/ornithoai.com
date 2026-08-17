@@ -211,7 +211,11 @@ export function Header() {
               : "h-18 max-w-[1180px] gap-6 border-x border-white/12 px-6 sm:px-10 lg:px-14",
           )}
         >
-          <Link href="/" className="flex items-center gap-3" aria-label={`${site.name} home`}>
+          <Link
+            href="/"
+            className="flex min-w-0 items-center gap-3"
+            aria-label={`${site.name} home`}
+          >
             <Image
               src="/logo-bird.png"
               alt=""
@@ -219,14 +223,14 @@ export function Header() {
               height={542}
               priority
               className={cn(
-                "w-auto transition-all duration-500 ease-out",
+                "w-auto shrink-0 transition-all duration-500 ease-out",
                 condensed ? "h-7" : "h-9",
               )}
             />
             <span className="flex flex-col leading-none">
               <span
                 className={cn(
-                  "font-display font-bold tracking-tight text-white transition-all duration-500 ease-out",
+                  "font-display font-bold tracking-tight whitespace-nowrap text-white transition-all duration-500 ease-out",
                   condensed ? "text-base" : "text-lg",
                 )}
               >
@@ -236,7 +240,7 @@ export function Header() {
                   glides instead of snapping. */}
               <span
                 className={cn(
-                  "overflow-hidden text-[0.6rem] font-medium tracking-[0.18em] text-white/45 uppercase transition-all duration-500 ease-out",
+                  "overflow-hidden text-[0.6rem] font-medium tracking-[0.18em] whitespace-nowrap text-white/45 uppercase transition-all duration-500 ease-out",
                   condensed
                     ? "mt-0 max-h-0 opacity-0"
                     : "mt-1 hidden max-h-4 opacity-100 sm:block",
@@ -251,7 +255,7 @@ export function Header() {
 
           <div
             className={cn(
-              "flex items-center transition-all duration-500 ease-out",
+              "flex shrink-0 items-center transition-all duration-500 ease-out",
               condensed ? "gap-2" : "gap-3",
             )}
           >

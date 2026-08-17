@@ -24,7 +24,6 @@ const TOP_LINE = "Welcome to ORNITHOAI — turning innovative ideas into digital
 const HEADLINE = "We build web and mobile apps with AI built in.";
 const SUBLINE =
   "New products from scratch, or AI added to the software you already run — designed, built, hosted and supported by one Hyderabad team.";
-const BOTTOM_LINE = "100+ projects delivered · 50+ happy clients · 24×7 support";
 
 /** Splits a line into individually animated words with a staggered delay. */
 function Words({
@@ -137,7 +136,7 @@ export function HeroSection() {
       <span className="floating-element" style={{ top: "74%", left: "92%", animationDelay: "3.8s" }} />
 
       <Container tone="dark" className="relative z-10">
-        <div className="flex min-h-[calc(100svh-4.5rem)] flex-col items-center justify-between gap-14 py-16 text-center lg:py-20">
+        <div className="flex min-h-[calc(100svh-4.5rem)] flex-col items-center justify-center gap-14 py-16 text-center lg:py-20">
           {/* Top tagline */}
           <div>
             <h2 className="font-mono text-[0.7rem] font-light tracking-[0.2em] text-electric-300/80 uppercase md:text-xs">
@@ -164,14 +163,6 @@ export function HeroSection() {
                 Explore our services
               </Button>
             </div>
-          </div>
-
-          {/* Bottom tagline */}
-          <div>
-            <div className="mx-auto mb-5 h-px w-16 bg-gradient-to-r from-transparent via-electric-400/60 to-transparent" />
-            <h2 className="font-mono text-[0.7rem] font-light tracking-[0.2em] text-electric-300/80 uppercase md:text-xs">
-              <Words text={BOTTOM_LINE} start={3600} step={80} />
-            </h2>
           </div>
         </div>
       </Container>

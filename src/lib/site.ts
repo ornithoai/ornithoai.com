@@ -458,13 +458,6 @@ export const services: Service[] = [
   },
 ];
 
-export const stats = [
-  { value: "100+", label: "Projects Delivered" },
-  { value: "50+", label: "Happy Clients" },
-  { value: "24×7", label: "Support" },
-  { value: "20+", label: "ERP Modules" },
-];
-
 export const trustBadges = ["Secure & Reliable", "Global Delivery", "24×7 Support"];
 
 /** Headline modules called out on the Smart School ERP collateral. */
@@ -477,7 +470,7 @@ export const erpHighlights = [
   { title: "Staff App", blurb: "Timetables, leave, payroll and classroom tools in one place.", icon: "staff" },
 ];
 
-/** The full module list — the "20+ modules" claim, itemised. */
+/** The full ERP module list, itemised. */
 export const erpModules = [
   "Admissions & Enquiry",
   "Student Information",

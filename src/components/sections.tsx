@@ -1,7 +1,7 @@
 import { Icon } from "./Icon";
-import { Button, Cell, CellGrid, Container, Eyebrow, Section } from "./ui";
+import { Button, Container, Eyebrow } from "./ui";
 import { LiquidMetalButton } from "./ui/liquid-metal-button";
-import { site, stats } from "@/lib/site";
+import { site } from "@/lib/site";
 
 /** Navy banner used at the top of every page except home. */
 export function PageHero({
@@ -32,32 +32,6 @@ export function PageHero({
         </div>
       </Container>
     </section>
-  );
-}
-
-/** Stat cells divided by the page's hairline grid. */
-export function StatsBar({ tone = "light" }: { tone?: "light" | "dark" }) {
-  return (
-    <Section tone={tone} containerClassName="py-16 lg:py-20">
-      <CellGrid tone={tone}>
-        {stats.map((stat) => (
-          <Cell key={stat.label} tone={tone} className="flex flex-col gap-5 p-6 sm:gap-10 sm:p-7">
-            <span
-              className={`font-display text-4xl font-semibold tracking-tight lg:text-5xl ${
-                tone === "dark" ? "text-white" : "text-navy-950"
-              }`}
-            >
-              {stat.value}
-            </span>
-            <span
-              className={`text-sm ${tone === "dark" ? "text-white/55" : "text-navy-950/55"}`}
-            >
-              {stat.label}
-            </span>
-          </Cell>
-        ))}
-      </CellGrid>
-    </Section>
   );
 }
 

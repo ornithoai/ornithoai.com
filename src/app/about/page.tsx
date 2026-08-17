@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { Icon, type IconName } from "@/components/Icon";
-import { CtaBand, PageHero, StatsBar } from "@/components/sections";
+import { CtaBand, PageHero } from "@/components/sections";
 import { Reveal } from "@/components/Reveal";
 import { Cell, CellGrid, Section, SectionHeading } from "@/components/ui";
 import RuixenBentoCards from "@/components/ui/ruixen-bento-cards";
@@ -22,8 +22,6 @@ export default function AboutPage() {
         highlight="software that pays for itself"
         lead="ORNITHOAI Soft Tech Pvt Ltd is a fast-growing technology company transforming businesses with cutting-edge mobile, web and software solutions."
       />
-
-      <StatsBar />
 
       <Section containerClassName="py-20 lg:py-28">
         <div className="grid items-center gap-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-20">

@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { ComponentProps, ReactNode } from "react";
 import { Icon, type IconName } from "../Icon";
 import { Reveal } from "../Reveal";
+import { cn } from "@/lib/utils";
 
 export type Tone = "light" | "dark";
 
@@ -84,8 +85,11 @@ export function Button({
 }: ButtonProps) {
   const sizing = size === "lg" ? "px-7 py-3.5 text-base" : "px-5 py-2.5 text-sm";
   return (
+    // cn(), not template concatenation: callers pass display/padding overrides
+    // (e.g. `hidden sm:inline-flex`) that have to beat the base utilities
+    // rather than tie with them on specificity and lose to stylesheet order.
     <Link
-      className={`${buttonBase} ${buttonVariants[variant]} ${sizing} ${className}`}
+      className={cn(buttonBase, buttonVariants[variant], sizing, className)}
       {...props}
     >
       {children}
